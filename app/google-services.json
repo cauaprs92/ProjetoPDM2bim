@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "210337313747",
+    "firebase_url": "https://projeto2-c52b0-default-rtdb.firebaseio.com",
+    "project_id": "projeto2-c52b0",
+    "storage_bucket": "projeto2-c52b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:210337313747:android:cb3626bd1dc4f311f4f526",
+        "android_client_info": {
+          "package_name": "com.caua.projeto2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaLKp1MMszrVFaqdbRjs2Tnah16wzxz44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

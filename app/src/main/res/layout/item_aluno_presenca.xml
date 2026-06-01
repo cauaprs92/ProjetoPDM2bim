@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_aluno"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="1dp"
+    app:cardBackgroundColor="@color/surface_white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="14dp"
+        android:gravity="center_vertical">
+
+        <!-- Avatar com iniciais -->
+        <FrameLayout
+            android:layout_width="44dp"
+            android:layout_height="44dp">
+
+            <View
+                android:id="@+id/view_avatar_bg"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_circle_blue" />
+
+            <TextView
+                android:id="@+id/tv_iniciais"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:text="JS"
+                android:gravity="center"
+                android:textColor="@android:color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </FrameLayout>
+
+        <!-- Nome e RA do aluno -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginHorizontal="12dp">
+
+            <TextView
+                android:id="@+id/tv_aluno_nome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="João da Silva Santos"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="3dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RA:"
+                    android:textSize="11sp"
+                    android:textColor="@color/text_hint" />
+
+                <TextView
+                    android:id="@+id/tv_aluno_ra"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=" 2023001"
+                    android:textSize="11sp"
+                    android:textColor="@color/text_secondary"
+                    android:textStyle="bold" />
+
+                <!-- Badge de faltas -->
+                <TextView
+                    android:id="@+id/tv_faltas_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3 faltas"
+                    android:textSize="10sp"
+                    android:textColor="@color/accent_orange"
+                    android:background="@drawable/bg_badge_warning"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="2dp"
+                    android:layout_marginStart="8dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Toggle Presença / Ausência -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_toggle_presenca"
+            android:padding="3dp">
+
+            <!-- Botão PRESENTE -->
+            <TextView
+                android:id="@+id/btn_presente"
+                android:layout_width="56dp"
+                android:layout_height="32dp"
+                android:text="P"
+                android:gravity="center"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:background="@drawable/bg_btn_presente_active" />
+
+            <!-- Botão AUSENTE -->
+            <TextView
+                android:id="@+id/btn_ausente"
+                android:layout_width="56dp"
+                android:layout_height="32dp"
+                android:text="F"
+                android:gravity="center"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_secondary"
+                android:background="@drawable/bg_btn_ausente_inactive" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Indicador lateral de status (faixa colorida) -->
+    <View
+        android:id="@+id/view_status_indicator"
+        android:layout_width="4dp"
+        android:layout_height="match_parent"
+        android:background="@color/accent_teal" />
+
+</androidx.cardview.widget.CardView>
