@@ -22,6 +22,7 @@
         </activity>
         <activity android:name=".RegistrarPresencaActivity" />
         <activity android:name=".RelatorioActivity" />
+        <activity android:name=".TurmasActivity" />
     </application>
 
 </manifest>

@@ -34,7 +34,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:paddingBottom="24dp">
+            android:paddingBottom="80dp">
 
             <!-- Card: Filtros do relatório -->
             <androidx.cardview.widget.CardView
@@ -108,7 +108,9 @@
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="01/03/2025"
-                                android:inputType="none" />
+                                android:inputType="none"
+                                android:focusable="false"
+                                android:clickable="true" />
 
                         </com.google.android.material.textfield.TextInputLayout>
 
@@ -131,7 +133,9 @@
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="31/05/2025"
-                                android:inputType="none" />
+                                android:inputType="none"
+                                android:focusable="false"
+                                android:clickable="true" />
 
                         </com.google.android.material.textfield.TextInputLayout>
 
@@ -362,5 +366,18 @@
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@color/surface_white"
+        app:elevation="16dp"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="@color/bottom_nav_color"
+        app:itemTextColor="@color/bottom_nav_color"
+        app:labelVisibilityMode="labeled" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
